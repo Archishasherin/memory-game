@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>New Memory Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="topbar">
+      <div class="branding">
+        <!-- Brain logo SVG (inline) -->
+        <svg class="brain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14c-5 0-8 4-8 9 0 6 3 10 8 10" />
+            <path d="M44 14c5 0 8 4 8 9 0 6-3 10-8 10" />
+            <path d="M32 10v44" />
+            <path d="M24 14v36" />
+            <path d="M40 14v36" />
+          </g>
+        </svg>
+        <div class="title">
+          <h1>New Memory Game</h1>
+          <p class="subtitle">Train your brain — match the pairs</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="status">
+          <span id="timer">⏱ 00:00</span>
+          <span id="moves">Moves: 0</span>
+        </div>
+        <button id="restart" class="btn">Restart</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="board" class="board" aria-label="Memory game board">
+        <!-- Cards injected by JavaScript -->
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>Made with ❤️ — New Memory Game</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
