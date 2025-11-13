@@ -1,10 +1,10 @@
-// New Memory Game - Soft Pastel Edition (flat flip, fruits)
+
 const board = document.getElementById('board');
 const restartBtn = document.getElementById('restart');
 const timerEl = document.getElementById('timer');
 const movesEl = document.getElementById('moves');
 
-// Fruits pairs (8 pairs -> 16 cards total)
+
 const FRUITS = ['🍎','🍌','🍇','🍓','🍉','🍒','🥝','🍍'];
 let cards = [];
 let firstCard = null;
@@ -17,9 +17,9 @@ let seconds = 0;
 let minutes = 0;
 let started = false;
 
-// Helpers
+
 function shuffleArray(arr){
-  // Fisher-Yates
+
   for(let i = arr.length-1; i>0; i--){
     const j = Math.floor(Math.random()*(i+1));
     [arr[i],arr[j]] = [arr[j],arr[i]];
